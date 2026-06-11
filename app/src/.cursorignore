@@ -1,0 +1,28 @@
+# .cursorignore
+
+# Gradle 构建文件
+**/build/
+**/.gradle/
+**/gradle-wrapper.properties
+**/local.properties
+
+# IDE 配置
+**/.idea/
+**/*.iml
+
+# 自动生成的代码
+**/generated/
+**/R.java
+**/BuildConfig.java
+
+# 资源文件（可选，根据需要）
+**/res/drawable/
+**/res/mipmap/
+**/res/raw/
+
+# 第三方库
+**/libs/
+
+# 日志和缓存
+**/*.log
+**/.cache/
